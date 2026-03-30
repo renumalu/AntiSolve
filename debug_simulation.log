@@ -1,0 +1,100 @@
+[2026-02-08T02:33:44.492Z] Simulation failed for undefined: Strategy not found
+Error: Strategy not found
+    at getSimulationAction (D:\ActiSolveAI\.next\dev\server\chunks\ssr\[root-of-the-server]__fe4ef713._.js:1125:30)
+    at async executeActionAndPrepareForRender (D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:36:3803)
+    at async D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:36:1109
+    at async handleAction (D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:34:23616)
+    at async renderToHTMLOrFlightImpl (D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:41:42130)
+    at async doRender (D:\ActiSolveAI\.next\dev\server\chunks\ssr\node_modules_next_dist_b5fa2c89._.js:3117:28)
+    at async AppPageRouteModule.handleResponse (D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:43:64241)
+    at async handleResponse (D:\ActiSolveAI\.next\dev\server\chunks\ssr\node_modules_next_dist_b5fa2c89._.js:3323:32)
+    at async Module.handler (D:\ActiSolveAI\.next\dev\server\chunks\ssr\node_modules_next_dist_b5fa2c89._.js:3694:20)
+    at async DevServer.renderToResponseWithComponentsImpl (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:1442:9)
+    at async DevServer.renderPageComponent (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:1494:24)
+    at async DevServer.renderToResponseImpl (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:1544:32)
+    at async DevServer.pipeImpl (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:1038:25)
+    at async NextNodeServer.handleCatchallRenderRequest (D:\ActiSolveAI\node_modules\next\dist\server\next-server.js:395:17)
+    at async DevServer.handleRequestImpl (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:929:17)
+    at async D:\ActiSolveAI\node_modules\next\dist\server\dev\next-dev-server.js:387:20
+    at async Span.traceAsyncFn (D:\ActiSolveAI\node_modules\next\dist\trace\trace.js:157:20)
+    at async DevServer.handleRequest (D:\ActiSolveAI\node_modules\next\dist\server\dev\next-dev-server.js:383:24)
+    at async invokeRender (D:\ActiSolveAI\node_modules\next\dist\server\lib\router-server.js:248:21)
+    at async handleRequest (D:\ActiSolveAI\node_modules\next\dist\server\lib\router-server.js:447:24)
+    at async requestHandlerImpl (D:\ActiSolveAI\node_modules\next\dist\server\lib\router-server.js:496:13)
+    at async Server.requestListener (D:\ActiSolveAI\node_modules\next\dist\server\lib\start-server.js:226:13)
+---
+[2026-02-08T02:33:45.713Z] Simulation failed for undefined: Strategy not found
+Error: Strategy not found
+    at getSimulationAction (D:\ActiSolveAI\.next\dev\server\chunks\ssr\[root-of-the-server]__fe4ef713._.js:1125:30)
+    at async executeActionAndPrepareForRender (D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:36:3803)
+    at async D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:36:1109
+    at async handleAction (D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:34:23616)
+    at async renderToHTMLOrFlightImpl (D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:41:42130)
+    at async doRender (D:\ActiSolveAI\.next\dev\server\chunks\ssr\node_modules_next_dist_b5fa2c89._.js:3117:28)
+    at async AppPageRouteModule.handleResponse (D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:43:64241)
+    at async handleResponse (D:\ActiSolveAI\.next\dev\server\chunks\ssr\node_modules_next_dist_b5fa2c89._.js:3323:32)
+    at async Module.handler (D:\ActiSolveAI\.next\dev\server\chunks\ssr\node_modules_next_dist_b5fa2c89._.js:3694:20)
+    at async DevServer.renderToResponseWithComponentsImpl (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:1442:9)
+    at async DevServer.renderPageComponent (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:1494:24)
+    at async DevServer.renderToResponseImpl (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:1544:32)
+    at async DevServer.pipeImpl (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:1038:25)
+    at async NextNodeServer.handleCatchallRenderRequest (D:\ActiSolveAI\node_modules\next\dist\server\next-server.js:395:17)
+    at async DevServer.handleRequestImpl (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:929:17)
+    at async D:\ActiSolveAI\node_modules\next\dist\server\dev\next-dev-server.js:387:20
+    at async Span.traceAsyncFn (D:\ActiSolveAI\node_modules\next\dist\trace\trace.js:157:20)
+    at async DevServer.handleRequest (D:\ActiSolveAI\node_modules\next\dist\server\dev\next-dev-server.js:383:24)
+    at async invokeRender (D:\ActiSolveAI\node_modules\next\dist\server\lib\router-server.js:248:21)
+    at async handleRequest (D:\ActiSolveAI\node_modules\next\dist\server\lib\router-server.js:447:24)
+    at async requestHandlerImpl (D:\ActiSolveAI\node_modules\next\dist\server\lib\router-server.js:496:13)
+    at async Server.requestListener (D:\ActiSolveAI\node_modules\next\dist\server\lib\start-server.js:226:13)
+---
+[2026-02-08T02:34:26.896Z] Simulation failed for undefined: Strategy not found
+Error: Strategy not found
+    at getSimulationAction (D:\ActiSolveAI\.next\dev\server\chunks\ssr\[root-of-the-server]__fe4ef713._.js:1125:30)
+    at async executeActionAndPrepareForRender (D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:36:3803)
+    at async D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:36:1109
+    at async handleAction (D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:34:23616)
+    at async renderToHTMLOrFlightImpl (D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:41:42130)
+    at async doRender (D:\ActiSolveAI\.next\dev\server\chunks\ssr\node_modules_next_dist_b5fa2c89._.js:3117:28)
+    at async AppPageRouteModule.handleResponse (D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:43:64241)
+    at async handleResponse (D:\ActiSolveAI\.next\dev\server\chunks\ssr\node_modules_next_dist_b5fa2c89._.js:3323:32)
+    at async Module.handler (D:\ActiSolveAI\.next\dev\server\chunks\ssr\node_modules_next_dist_b5fa2c89._.js:3694:20)
+    at async DevServer.renderToResponseWithComponentsImpl (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:1442:9)
+    at async DevServer.renderPageComponent (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:1494:24)
+    at async DevServer.renderToResponseImpl (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:1544:32)
+    at async DevServer.pipeImpl (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:1038:25)
+    at async NextNodeServer.handleCatchallRenderRequest (D:\ActiSolveAI\node_modules\next\dist\server\next-server.js:395:17)
+    at async DevServer.handleRequestImpl (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:929:17)
+    at async D:\ActiSolveAI\node_modules\next\dist\server\dev\next-dev-server.js:387:20
+    at async Span.traceAsyncFn (D:\ActiSolveAI\node_modules\next\dist\trace\trace.js:157:20)
+    at async DevServer.handleRequest (D:\ActiSolveAI\node_modules\next\dist\server\dev\next-dev-server.js:383:24)
+    at async invokeRender (D:\ActiSolveAI\node_modules\next\dist\server\lib\router-server.js:248:21)
+    at async handleRequest (D:\ActiSolveAI\node_modules\next\dist\server\lib\router-server.js:447:24)
+    at async requestHandlerImpl (D:\ActiSolveAI\node_modules\next\dist\server\lib\router-server.js:496:13)
+    at async Server.requestListener (D:\ActiSolveAI\node_modules\next\dist\server\lib\start-server.js:226:13)
+---
+[2026-02-08T02:34:27.871Z] Simulation failed for undefined: Strategy not found
+Error: Strategy not found
+    at getSimulationAction (D:\ActiSolveAI\.next\dev\server\chunks\ssr\[root-of-the-server]__fe4ef713._.js:1125:30)
+    at async executeActionAndPrepareForRender (D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:36:3803)
+    at async D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:36:1109
+    at async handleAction (D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:34:23616)
+    at async renderToHTMLOrFlightImpl (D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:41:42130)
+    at async doRender (D:\ActiSolveAI\.next\dev\server\chunks\ssr\node_modules_next_dist_b5fa2c89._.js:3117:28)
+    at async AppPageRouteModule.handleResponse (D:\ActiSolveAI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js:43:64241)
+    at async handleResponse (D:\ActiSolveAI\.next\dev\server\chunks\ssr\node_modules_next_dist_b5fa2c89._.js:3323:32)
+    at async Module.handler (D:\ActiSolveAI\.next\dev\server\chunks\ssr\node_modules_next_dist_b5fa2c89._.js:3694:20)
+    at async DevServer.renderToResponseWithComponentsImpl (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:1442:9)
+    at async DevServer.renderPageComponent (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:1494:24)
+    at async DevServer.renderToResponseImpl (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:1544:32)
+    at async DevServer.pipeImpl (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:1038:25)
+    at async NextNodeServer.handleCatchallRenderRequest (D:\ActiSolveAI\node_modules\next\dist\server\next-server.js:395:17)
+    at async DevServer.handleRequestImpl (D:\ActiSolveAI\node_modules\next\dist\server\base-server.js:929:17)
+    at async D:\ActiSolveAI\node_modules\next\dist\server\dev\next-dev-server.js:387:20
+    at async Span.traceAsyncFn (D:\ActiSolveAI\node_modules\next\dist\trace\trace.js:157:20)
+    at async DevServer.handleRequest (D:\ActiSolveAI\node_modules\next\dist\server\dev\next-dev-server.js:383:24)
+    at async invokeRender (D:\ActiSolveAI\node_modules\next\dist\server\lib\router-server.js:248:21)
+    at async handleRequest (D:\ActiSolveAI\node_modules\next\dist\server\lib\router-server.js:447:24)
+    at async requestHandlerImpl (D:\ActiSolveAI\node_modules\next\dist\server\lib\router-server.js:496:13)
+    at async Server.requestListener (D:\ActiSolveAI\node_modules\next\dist\server\lib\start-server.js:226:13)
+---
